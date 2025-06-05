@@ -1,0 +1,54 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio 2012
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DCCK_Vision", "DCCK_Vision\DCCK_Vision.csproj", "{23C6E8EE-08D5-45E5-92C3-080DFB04AC23}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SplashForm", "SplashForm\SplashForm.csproj", "{E486A846-5BFA-4D2B-BBFC-0385CB94C1BE}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "IPTextBox", "IPTextBox\IPTextBox.csproj", "{415E59A3-FEDF-4F4F-BB3D-8482A83E29EA}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Debug|Mixed Platforms = Debug|Mixed Platforms
+		Debug|x86 = Debug|x86
+		Release|Any CPU = Release|Any CPU
+		Release|Mixed Platforms = Release|Mixed Platforms
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{23C6E8EE-08D5-45E5-92C3-080DFB04AC23}.Debug|Any CPU.ActiveCfg = Debug|x86
+		{23C6E8EE-08D5-45E5-92C3-080DFB04AC23}.Debug|Mixed Platforms.ActiveCfg = Debug|x86
+		{23C6E8EE-08D5-45E5-92C3-080DFB04AC23}.Debug|Mixed Platforms.Build.0 = Debug|x86
+		{23C6E8EE-08D5-45E5-92C3-080DFB04AC23}.Debug|x86.ActiveCfg = Debug|x86
+		{23C6E8EE-08D5-45E5-92C3-080DFB04AC23}.Debug|x86.Build.0 = Debug|x86
+		{23C6E8EE-08D5-45E5-92C3-080DFB04AC23}.Release|Any CPU.ActiveCfg = Release|x86
+		{23C6E8EE-08D5-45E5-92C3-080DFB04AC23}.Release|Mixed Platforms.ActiveCfg = Release|x86
+		{23C6E8EE-08D5-45E5-92C3-080DFB04AC23}.Release|Mixed Platforms.Build.0 = Release|x86
+		{23C6E8EE-08D5-45E5-92C3-080DFB04AC23}.Release|x86.ActiveCfg = Release|x86
+		{23C6E8EE-08D5-45E5-92C3-080DFB04AC23}.Release|x86.Build.0 = Release|x86
+		{E486A846-5BFA-4D2B-BBFC-0385CB94C1BE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E486A846-5BFA-4D2B-BBFC-0385CB94C1BE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E486A846-5BFA-4D2B-BBFC-0385CB94C1BE}.Debug|Mixed Platforms.ActiveCfg = Debug|Any CPU
+		{E486A846-5BFA-4D2B-BBFC-0385CB94C1BE}.Debug|Mixed Platforms.Build.0 = Debug|Any CPU
+		{E486A846-5BFA-4D2B-BBFC-0385CB94C1BE}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{E486A846-5BFA-4D2B-BBFC-0385CB94C1BE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E486A846-5BFA-4D2B-BBFC-0385CB94C1BE}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E486A846-5BFA-4D2B-BBFC-0385CB94C1BE}.Release|Mixed Platforms.ActiveCfg = Release|Any CPU
+		{E486A846-5BFA-4D2B-BBFC-0385CB94C1BE}.Release|Mixed Platforms.Build.0 = Release|Any CPU
+		{E486A846-5BFA-4D2B-BBFC-0385CB94C1BE}.Release|x86.ActiveCfg = Release|Any CPU
+		{415E59A3-FEDF-4F4F-BB3D-8482A83E29EA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{415E59A3-FEDF-4F4F-BB3D-8482A83E29EA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{415E59A3-FEDF-4F4F-BB3D-8482A83E29EA}.Debug|Mixed Platforms.ActiveCfg = Debug|Any CPU
+		{415E59A3-FEDF-4F4F-BB3D-8482A83E29EA}.Debug|Mixed Platforms.Build.0 = Debug|Any CPU
+		{415E59A3-FEDF-4F4F-BB3D-8482A83E29EA}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{415E59A3-FEDF-4F4F-BB3D-8482A83E29EA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{415E59A3-FEDF-4F4F-BB3D-8482A83E29EA}.Release|Any CPU.Build.0 = Release|Any CPU
+		{415E59A3-FEDF-4F4F-BB3D-8482A83E29EA}.Release|Mixed Platforms.ActiveCfg = Release|Any CPU
+		{415E59A3-FEDF-4F4F-BB3D-8482A83E29EA}.Release|Mixed Platforms.Build.0 = Release|Any CPU
+		{415E59A3-FEDF-4F4F-BB3D-8482A83E29EA}.Release|x86.ActiveCfg = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal
