@@ -81,6 +81,7 @@ namespace DCCK_Vision
 
         }
         # endregion
+
         #region 日志显示
         public void MessageShow(Color c, string text)
         {
